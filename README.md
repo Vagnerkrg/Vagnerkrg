@@ -33,7 +33,7 @@ Plataforma de engenharia de agentes cognitivos com arquitetura modular de **Reas
 
 ### [Moto G7 Distributed Video Automation Platform — Remote Control & Orchestration](https://github.com/Vagnerkrg/moto-g7-server-admin)
 
-Infraestrutura distribuída **Windows + Moto G7/Termux + PC Worker**, conectada por **Tailscale + SSH por chave**, para controle e orquestração de uma pipeline de automação de vídeos. Inclui **Scheduler, filas por Tiers, estado persistente, execução não assistida, monitoramento read-only, Watcher e publicação**, validada ponta a ponta em execução real, com tratamento de falhas e otimização de latência de **8,3s para 2,16s (~74%)**.
+**Servidor pessoal no Moto G7** — infraestrutura distribuída (**Windows + Moto G7/Termux + PC Worker**) conectada por **Tailscale e SSH por chave**, orquestrando uma pipeline de automação de vídeos com **agendamento, filas por prioridade, estado persistente e execução não assistida**. Monitoramento, watcher e publicação validados ponta a ponta em execução real, com tratamento de falhas e latência reduzida de **8,3s para 2,16s (~74%)**.
 
 <a href="https://github.com/Vagnerkrg/moto-g7-server-admin">
   <img src="https://img.shields.io/badge/Ver%20Reposit%C3%B3rio-181717?style=flat-square&logo=github&logoColor=white"/>
