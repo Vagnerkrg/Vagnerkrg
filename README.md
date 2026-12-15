@@ -31,9 +31,9 @@ Plataforma de engenharia de agentes cognitivos com arquitetura modular de **Reas
 <a href="https://github.com/Vagnerkrg/llm-data-intelligence-system"><img src="https://img.shields.io/badge/Ver%20Reposit%C3%B3rio-181717?style=flat-square&logo=github&logoColor=white"/></a>
 <a href="https://github.com/Vagnerkrg/llm-data-intelligence-system/actions"><img src="https://img.shields.io/badge/CI%20GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/></a>
 
-### [Moto G7 Distributed Video Automation Platform — Remote Control & Orchestration](https://github.com/Vagnerkrg/moto-g7-server-admin)
+### [Moto G7 — Servidor oficial do Pergunta aí](https://github.com/Vagnerkrg/moto-g7-server-admin)
 
-**Servidor pessoal no Moto G7** — infraestrutura distribuída (**Windows + Moto G7/Termux + PC Worker**) conectada por **Tailscale e SSH por chave**, orquestrando uma pipeline de automação de vídeos com **agendamento, filas por prioridade, estado persistente e execução não assistida**. Monitoramento, watcher e publicação validados ponta a ponta em execução real, com tratamento de falhas e latência reduzida de **8,3s para 2,16s (~74%)**.
+**Um celular reaproveitado como servidor de produção.** O Moto G7 roda hoje o **Pergunta aí** de verdade: o motor de IA que responde perguntas sobre planilhas **com as fontes da resposta**, uma API de laboratório para testes e a **vitrine viva** de status do meu site. Acesso remoto seguro por **Tailscale e SSH só por chave**, sobe sozinho ao ligar e tem **monitoramento 24h com watchdog** que detecta falha e se recupera sem intervenção. É onde testo cada entrega do produto em hardware real, com datasets públicos e respostas conferíveis.
 
 <a href="https://github.com/Vagnerkrg/moto-g7-server-admin">
   <img src="https://img.shields.io/badge/Ver%20Reposit%C3%B3rio-181717?style=flat-square&logo=github&logoColor=white"/>
