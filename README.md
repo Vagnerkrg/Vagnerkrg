@@ -15,6 +15,9 @@ Atuo em Ciência de Dados, Engenharia de Dados e Engenharia de Agentes de IA, pr
   <a href="https://vagnerkrg.github.io/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0F766E?style=flat-square&logo=githubpages&logoColor=white"/></a>
   <a href="mailto:vagnerdev01@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/vagnerferreiradata/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
+  <a href="https://pergunta-ai.pages.dev"><img src="https://img.shields.io/badge/Pergunta%20a%C3%AD-0891B2?style=flat-square&logo=cloudflarepages&logoColor=white"/></a>
+  <a href="https://www.instagram.com/krg.rj/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white"/></a>
+  <a href="https://x.com/krg_dev"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white"/></a>
   <a href="https://wa.me/5524992995944"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white"/></a>
 </p>
 <p align="center"><img src="https://komarev.com/ghpvc/?username=Vagnerkrg&label=Profile%20Views&style=flat&color=0D1117"></p>
@@ -24,11 +27,12 @@ Atuo em Ciência de Dados, Engenharia de Dados e Engenharia de Agentes de IA, pr
 💎 Projetos em Destaque
 </h2>
 
-### [LLM Data Intelligence System](https://github.com/Vagnerkrg/llm-data-intelligence-system)
+### [Pergunta aí — LLM Data Intelligence System](https://pergunta-ai.pages.dev)
 
 Plataforma de engenharia de agentes cognitivos com arquitetura modular de **Reasoning → Planning → Execution → Memory → Evaluation → Learning → Evolution**, evoluindo para um ciclo de **Experience → Evaluation → Learning → Knowledge → Memory → Optimization → Evolution → Adaptation**. **2.600+ testes automatizados**, CI via GitHub Actions, observabilidade, contratos API/UI, segurança e governança (V1.30), ADRs e evolução versionada por milestones.
 
 <a href="https://github.com/Vagnerkrg/llm-data-intelligence-system"><img src="https://img.shields.io/badge/Ver%20Reposit%C3%B3rio-181717?style=flat-square&logo=github&logoColor=white"/></a>
+<a href="https://pergunta-ai.pages.dev"><img src="https://img.shields.io/badge/Site%20do%20produto-0891B2?style=flat-square&logo=cloudflarepages&logoColor=white"/></a>
 <a href="https://github.com/Vagnerkrg/llm-data-intelligence-system/actions"><img src="https://img.shields.io/badge/CI%20GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/></a>
 
 ### [Moto G7 — Servidor oficial do Pergunta aí](https://github.com/Vagnerkrg/moto-g7-server-admin)
