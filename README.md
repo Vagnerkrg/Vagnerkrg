@@ -29,7 +29,7 @@ Atuo em Ciência de Dados, Engenharia de Dados e Engenharia de Agentes de IA, pr
 
 ### [Pergunta aí — LLM Data Intelligence System](https://pergunta-ai.pages.dev)
 
-Plataforma de engenharia de agentes cognitivos com arquitetura modular de **Reasoning → Planning → Execution → Memory → Evaluation → Learning → Evolution**, evoluindo para um ciclo de **Experience → Evaluation → Learning → Knowledge → Memory → Optimization → Evolution → Adaptation**. **2.900+ testes automatizados**, CI via GitHub Actions, observabilidade, contratos API/UI, segurança e governança (V1.30), ADRs e evolução versionada por milestones.
+Plataforma de engenharia de agentes cognitivos com arquitetura modular de **Reasoning → Planning → Execution → Memory → Evaluation → Learning → Evolution**, evoluindo para um ciclo de **Experience → Evaluation → Learning → Knowledge → Memory → Optimization → Evolution → Adaptation**. **3.000+ testes automatizados**, CI via GitHub Actions, observabilidade, contratos API/UI, segurança e governança (V1.30), ADRs e evolução versionada por milestones.
 
 <a href="https://github.com/Vagnerkrg/llm-data-intelligence-system"><img src="https://img.shields.io/badge/Ver%20Reposit%C3%B3rio-181717?style=flat-square&logo=github&logoColor=white"/></a>
 <a href="https://pergunta-ai.pages.dev"><img src="https://img.shields.io/badge/Site%20do%20produto-0891B2?style=flat-square&logo=cloudflarepages&logoColor=white"/></a>
