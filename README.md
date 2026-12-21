@@ -15,7 +15,7 @@ Sou CEO e Produtor do Pergunta aí — inteligência dos seus dados nas suas mã
   <a href="https://vagner.is-a.dev/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0284C7?style=flat-square&logo=githubpages&logoColor=white"/></a>
   <a href="mailto:vagnerdev01@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/vagnerferreiradata/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-  <a href="https://pergunta-ai.pages.dev"><img src="./botao-pergunta-ai-oficial.png" height="28" alt="Pergunta aí"/></a>
+  <a href="https://pergunta-ai.pages.dev"><img src="./botao-pergunta-ai-oficial.png" height="20" alt="Pergunta aí"/></a>
   <a href="https://www.instagram.com/krg.rj/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white"/></a>
   <a href="https://x.com/krg_dev"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white"/></a>
   <a href="https://wa.me/5524992995944"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white"/></a>
@@ -32,7 +32,7 @@ Sou CEO e Produtor do Pergunta aí — inteligência dos seus dados nas suas mã
 **Pergunta aí — inteligência dos seus dados nas suas mãos.** Produto em desenvolvimento e teste: você envia planilhas e documentos, pergunta em português e recebe respostas **com fontes**, no PC e no celular. Demonstração de 15 dias em preparação, planos a partir de R$ 49,90/mês, cobrança ainda não ativada. **3.000+ testes automatizados verificados**, suíte completa verde na CI antes de cada merge.
 
 <a href="https://github.com/Vagnerkrg/pergunta-ai"><img src="https://img.shields.io/badge/Vitrine%20do%20produto-06B6D4?style=flat-square&logo=github&logoColor=white"/></a>
-<a href="https://pergunta-ai.pages.dev"><img src="./botao-pergunta-ai-oficial.png" height="28" alt="Pergunta aí"/></a>
+<a href="https://pergunta-ai.pages.dev"><img src="./botao-pergunta-ai-oficial.png" height="20" alt="Pergunta aí"/></a>
 <img src="https://img.shields.io/badge/Demonstra%C3%A7%C3%A3o-15%20dias-06B6D4?style=flat-square"/>
 <img src="https://img.shields.io/badge/Testes-3.000%2B%20verificados-0EA5E9?style=flat-square"/>
 
