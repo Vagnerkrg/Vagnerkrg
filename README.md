@@ -4,11 +4,11 @@
 
 
 
-<h3 align="center">Data Scientist | AI/Data Engineer | LLM & Agentic Systems</h3>
+<h3 align="center">Cientista de Dados | Engenheiro de IA | CEO e Produtor do Pergunta aí</h3>
 <h4 align="center">Python · SQL · PySpark · AWS · LLMs · RAG</h4>
 
 <p align="center">
-Atuo em Ciência de Dados, Engenharia de Dados e Engenharia de Agentes de IA, projetando pipelines de dados, modelos de Machine Learning e sistemas inteligentes baseados em LLMs, RAG e arquiteturas agentic. Uno análise estatística, engenharia de software e MLOps para projetar, desenvolver e evoluir sistemas orientados a dados e IA.
+Sou CEO e produtor do **Pergunta aí** — inteligência dos seus dados nas suas mãos: produto que transforma planilhas em respostas claras, com fontes, no PC e no celular. Atuo em Ciência de Dados, Engenharia de Dados e Engenharia de Agentes de IA, com pipelines, Machine Learning, LLMs, RAG e arquiteturas agentic.
 
 
 <p align="center">
@@ -27,13 +27,20 @@ Atuo em Ciência de Dados, Engenharia de Dados e Engenharia de Agentes de IA, pr
 💎 Projetos em Destaque
 </h2>
 
-### [Pergunta aí — LLM Data Intelligence System](https://pergunta-ai.pages.dev)
+### [Pergunta aí](https://pergunta-ai.pages.dev)
 
-Plataforma de engenharia de agentes cognitivos com arquitetura modular de **Reasoning → Planning → Execution → Memory → Evaluation → Learning → Evolution**, evoluindo para um ciclo de **Experience → Evaluation → Learning → Knowledge → Memory → Optimization → Evolution → Adaptation**. **3.000+ testes automatizados**, CI via GitHub Actions, observabilidade, contratos API/UI, segurança e governança (V1.30), ADRs e evolução versionada por milestones.
+**Pergunta aí — inteligência dos seus dados nas suas mãos.** Produto em desenvolvimento e teste: você envia planilhas e documentos, pergunta em português e recebe respostas **com fontes**, no PC e no celular. Demonstração de 15 dias em preparação, planos a partir de R$ 49,90/mês, cobrança ainda não ativada. **3.000+ testes automatizados verificados**, suíte completa verde na CI antes de cada merge.
 
-<a href="https://github.com/Vagnerkrg/llm-data-intelligence-system"><img src="https://img.shields.io/badge/Ver%20Reposit%C3%B3rio-181717?style=flat-square&logo=github&logoColor=white"/></a>
+<a href="https://github.com/Vagnerkrg/pergunta-ai"><img src="https://img.shields.io/badge/Vitrine%20do%20produto-0891B2?style=flat-square&logo=github&logoColor=white"/></a>
 <a href="https://pergunta-ai.pages.dev"><img src="https://img.shields.io/badge/Site%20do%20produto-0891B2?style=flat-square&logo=cloudflarepages&logoColor=white"/></a>
-<a href="https://github.com/Vagnerkrg/llm-data-intelligence-system/actions"><img src="https://img.shields.io/badge/CI%20GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/Demonstra%C3%A7%C3%A3o-15%20dias-22C55E?style=flat-square"/>
+<img src="https://img.shields.io/badge/Testes-3.000%2B%20verificados-7C3AED?style=flat-square"/>
+
+### [LLM Data Intelligence System](https://github.com/Vagnerkrg/llm-data-intelligence-system)
+
+Projeto de Ciência de Dados e Engenharia de IA em desenvolvimento: sistema de inteligência de dados com LLMs, RAG, agentes, embeddings, pipelines e respostas com fontes, com avaliação de qualidade e evolução versionada.
+
+<a href="https://github.com/Vagnerkrg/llm-data-intelligence-system"><img src="https://img.shields.io/badge/Ver%20projeto-181717?style=flat-square&logo=github&logoColor=white"/></a>
 
 ### [Moto G7 — Servidor oficial do Pergunta aí](https://github.com/Vagnerkrg/moto-g7-server-admin)
 
