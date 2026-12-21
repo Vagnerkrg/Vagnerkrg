@@ -8,7 +8,7 @@
 <h4 align="center">Python · SQL · PySpark · AWS · LLMs · RAG</h4>
 
 <p align="center">
-Sou CEO e produtor do **Pergunta aí** — inteligência dos seus dados nas suas mãos: produto que transforma planilhas em respostas claras, com fontes, no PC e no celular. Atuo em Ciência de Dados, Engenharia de Dados e Engenharia de Agentes de IA, com pipelines, Machine Learning, LLMs, RAG e arquiteturas agentic.
+Sou CEO e Produtor do Pergunta aí — inteligência dos seus dados nas suas mãos: produto que transforma planilhas em respostas claras, com fontes, no PC e no celular. Atuo em Ciência de Dados, Engenharia de Dados e Engenharia de Agentes de IA, com pipelines, Machine Learning, LLMs, RAG e arquiteturas agentic.
 
 
 <p align="center">
