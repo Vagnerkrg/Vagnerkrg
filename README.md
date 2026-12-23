@@ -29,12 +29,12 @@ Sou CEO e Produtor do Pergunta aí — inteligência dos seus dados nas suas mã
 
 ### [Pergunta aí](https://pergunta-ai.pages.dev)
 
-**Pergunta aí — inteligência dos seus dados nas suas mãos.** Produto em desenvolvimento e teste: você envia planilhas e documentos, pergunta em português e recebe respostas **com fontes**, no PC e no celular. Demonstração de 15 dias em preparação, planos a partir de R$ 49,90/mês, cobrança ainda não ativada. **3.000+ testes automatizados verificados**, suíte completa verde na CI antes de cada merge.
+**Pergunta aí — inteligência dos seus dados nas suas mãos.** Produto em desenvolvimento e teste: você envia planilhas e documentos, pergunta em português e recebe respostas **com fontes**, no PC e no celular. Cadastro/login, beta Premium Plus, recuperação de senha por e-mail, pipeline de planilhas, painel administrativo Fase 1 com MFA fail-closed e melhorias de operação já foram comprovados nas rodadas recentes. Demonstração de 15 dias em preparação, planos a partir de R$ 49,90/mês e cobrança ainda não ativada. **Suíte local completa mais recente: 3.212 testes passando, 1 pulado e 0 falhas (23/12/2026).**
 
 <a href="https://github.com/Vagnerkrg/pergunta-ai"><img src="https://img.shields.io/badge/Vitrine%20do%20produto-06B6D4?style=flat-square&logo=github&logoColor=white"/></a>
 <a href="https://pergunta-ai.pages.dev"><img src="./botao-pergunta-ai-oficial.png" height="20" alt="Pergunta aí"/></a>
 <img src="https://img.shields.io/badge/Demonstra%C3%A7%C3%A3o-15%20dias-06B6D4?style=flat-square"/>
-<img src="https://img.shields.io/badge/Testes-3.000%2B%20verificados-0EA5E9?style=flat-square"/>
+<img src="https://img.shields.io/badge/Testes-3.212%20passando-0EA5E9?style=flat-square"/>
 
 ### [LLM Data Intelligence System](https://github.com/Vagnerkrg/llm-data-intelligence-system)
 
