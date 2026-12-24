@@ -18,7 +18,7 @@ Sou CEO e Produtor do Pergunta aí — inteligência dos seus dados nas suas mã
   <a href="https://pergunta-ai.pages.dev"><img src="./botao-pergunta-ai-oficial.png" height="20" alt="Pergunta aí"/></a>
   <a href="https://www.instagram.com/krg.rj/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white"/></a>
   <a href="https://x.com/krg_dev"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white"/></a>
-  <a href="https://wa.me/5524992995944"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white"/></a>
+  <a href="https://wa.me/5524999798882"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white"/></a>
 </p>
 <p align="center"><img src="https://komarev.com/ghpvc/?username=Vagnerkrg&label=Profile%20Views&style=flat&color=0D1117"></p>
 
