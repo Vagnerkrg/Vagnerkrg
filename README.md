@@ -241,3 +241,7 @@ APIs · n8n · Streamlit · Dash · Power BI · Advanced Excel
 </p>
 
 <p align="center">⭐ Evolução contínua em Ciência de Dados, Engenharia de Dados e Agentes de IA aplicados a sistemas reais. ⭐</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" alt="Rodapé" width="100%" />
+</p>
