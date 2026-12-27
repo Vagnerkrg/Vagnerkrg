@@ -241,5 +241,5 @@ APIs · n8n · Streamlit · Dash · Power BI · Advanced Excel
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=140&section=footer&text=%E2%AD%90%20Evolu%C3%A7%C3%A3o%20cont%C3%ADnua%20em%20Ci%C3%AAncia%20de%20Dados%2C%20Engenharia%20de%20Dados%20e%20Agentes%20de%20IA%20aplicados%20a%20sistemas%20reais.%20%E2%AD%90&fontSize=18&fontColor=ffffff&fontAlign=50&fontAlignY=65" alt="Rodapé" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=170&section=footer&text=%E2%AD%90%20Evolu%C3%A7%C3%A3o%20cont%C3%ADnua%20em%20Ci%C3%AAncia%20de%20Dados%2C&fontSize=20&fontColor=ffffff&fontAlign=50&fontAlignY=58&desc=Engenharia%20de%20Dados%20e%20Agentes%20de%20IA%20aplicados%20a%20sistemas%20reais.%20%E2%AD%90&descSize=16&descAlign=50&descAlignY=78" alt="Rodapé" width="100%" />
 </p>
